@@ -1123,38 +1123,19 @@ with col2:
 
 st.divider()
 
-st.markdown(
-    """
-    <div style="
-        text-align:center;
-        padding:20px 0;
-    ">
-        <h3 style="color:#F28C28;">
-            🧬 MolecuScope
-        </h3>
 
-        <p style="
-            color:#AEB4BA;
-            font-size:12px;
-        ">
-            Molecular Exploration & Analysis Platform
-        </p>
-
-        <p style="
-            color:#777F87;
-            font-size:11px;
-        ">
-            Powered by RDKit · PubChem PUG REST · py3Dmol
-        </p>
-
-        <p style="
-            color:#777F87;
-            font-size:10px;
-        ">
-            Molecular descriptors are calculated estimates,
-            not experimental measurements.
-        </p>
-    </div>
-    """,
-    unsafe_allow_html=True
-)
+st.markdown("""
+<div style="text-align:center; margin-top:10px;">
+    <p style="color:#AEB4BA; font-size:12px;">
+        Molecular Exploration & Analysis Platform
+    </p>
+    <p style="color:#777F87; font-size:11px;">
+        Powered by RDKit · PubChem PUG REST · py3Dmol
+    </p>
+    <p style="color:#777F87; font-size:10px;">
+        Molecular descriptors are calculated estimates,
+        not experimental measurements.
+    </p>
+</div>
+""", unsafe_allow_html=True)
+}
