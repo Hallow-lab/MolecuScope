@@ -1,4 +1,4 @@
-```python
+
 import io
 import html
 import os
