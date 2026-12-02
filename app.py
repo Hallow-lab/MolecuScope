@@ -684,41 +684,14 @@ def show_molecule(name, smiles, source=""):
 # HEADER
 # ============================================================
 
-st.markdown("""
-<div style="padding: 10px 0 22px 0;">
-
-    <div style="
-        color:#F28C28;
-        letter-spacing:3px;
-        font-size:11px;
-        font-weight:800;
-        text-transform:uppercase;">
-
-        Molecular Exploration Platform
-
-    </div>
-
-    <h1 style="
-        color:#F4F3EF;
-        font-size:42px;
-        margin:8px 0 4px 0;">
-
-        🧬 MolecuScope
-
-    </h1>
-
-    <p style="
-        color:#AEB4BA;
-        font-size:15px;
-        margin-top:0;">
-
-        Discover molecular structures, visualize 3D conformations
-        and analyze physicochemical properties.
-
-    </p>
-
-</div>
-""", unsafe_allow_html=True)
+st.markdown(
+    '<div style="padding:10px 0 22px 0;">'
+    '<div style="color:#F28C28;letter-spacing:3px;font-size:11px;font-weight:800;text-transform:uppercase;">Molecular Exploration Platform</div>'
+    '<h1 style="color:#F4F3EF;font-size:42px;margin:8px 0 4px 0;">🧬 MolecuScope</h1>'
+    '<p style="color:#AEB4BA;font-size:15px;margin-top:0;">Discover molecular structures, visualize 3D conformations and analyze physicochemical properties.</p>'
+    '</div>',
+    unsafe_allow_html=True
+)
 
 
 # ============================================================
@@ -958,38 +931,11 @@ elif mode == "Upload CSV":
 
 st.markdown("---")
 
-st.markdown("""
-<div style="
-    text-align:center;
-    padding:12px 0 18px 0;">
-
-    <p style="
-        color:#AEB4BA;
-        font-size:12px;
-        margin:4px 0;">
-
-        Molecular Exploration & Analysis Platform
-
-    </p>
-
-    <p style="
-        color:#777F87;
-        font-size:11px;
-        margin:4px 0;">
-
-        Powered by RDKit · PubChem PUG REST · py3Dmol
-
-    </p>
-
-    <p style="
-        color:#777F87;
-        font-size:10px;
-        margin:4px 0;">
-
-        Molecular descriptors are calculated estimates,
-        not experimental measurements.
-
-    </p>
-
-</div>
-""", unsafe_allow_html=True)
+st.markdown(
+    '<div style="text-align:center;padding:12px 0 18px 0;">'
+    '<p style="color:#AEB4BA;font-size:12px;margin:4px 0;">Molecular Exploration & Analysis Platform</p>'
+    '<p style="color:#777F87;font-size:11px;margin:4px 0;">Powered by RDKit · PubChem PUG REST · py3Dmol</p>'
+    '<p style="color:#777F87;font-size:10px;margin:4px 0;">Molecular descriptors are calculated estimates, not experimental measurements.</p>'
+    '</div>',
+    unsafe_allow_html=True
+)
