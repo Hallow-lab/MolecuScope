@@ -32,31 +32,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-st.markdown("""
-<div style="
-    color:#F28C28;
-    letter-spacing:3px;
-    font-size:11px;
-    font-weight:800;
-    text-transform:uppercase;">
-    Molecular Exploration Platform
-</div>
-
-<h1 style="
-    color:#F4F3EF;
-    font-size:42px;
-    margin:8px 0 4px 0;">
-    🧬 MolecuScope
-</h1>
-
-<p style="
-    color:#AEB4BA;
-    font-size:15px;
-    margin-top:0;">
-    Discover molecular structures, visualize 3D conformations
-    and analyze physicochemical properties.
-</p>
-""", unsafe_allow_html=True)
 # ============================================================
 # CUSTOM CSS
 # ============================================================
